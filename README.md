@@ -7,7 +7,7 @@
 
 <p align="center">
   <b>Jobee'sLair for PS4: a store app for jailbroken PS4s.</b><br>
-  Version 2.0 · Title ID <code>JOBE00001</code> · made by JVK3R
+  Version 2.1 · Title ID <code>JOBE00001</code> · made by JVK3R
 </p>
 
 <p align="center">
@@ -47,8 +47,9 @@ This repo has the PS4 releases. The PS5 app lives at [JVK3R/JobeesLair](https://
 
 I rebuilt the PS4 app from scratch on **JoUI**, my own engine, made just for the PS4.
 
-- **No debrid needed.** Without a debrid, Games opens on a **No debrid needed** row: about 200 games from free hosts
-  (Rootz, MediaFire, Archive.org) at full speed. The rest of the list (3,700+ in all) is still there to browse.
+- **No debrid needed.** Without a debrid, Games opens on a **No debrid needed** row: over 1,000 games from free hosts.
+  VikingFile's page opens right in the app (11.xx, 13.xx and 14.xx): pass its check and press Download. The rest of
+  the list (3,700+ in all) is still there to browse.
 - **Games, laid out like a store.** Big art for the game in focus, Most popular, New releases, Top rated, genres, and
   Sort & filter.
 - **Installs while it downloads.** A game that comes as a .pkg starts installing before the download is done.
