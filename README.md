@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://github.com/JVK3R/JobeesLair-PS4/releases/latest"><img src="https://img.shields.io/github/v/release/JVK3R/JobeesLair-PS4?style=for-the-badge&label=Download&color=e5322d" alt="Download Jobee'sLair for PS4"></a>
   <a href="https://jobees.org/#support"><img src="https://img.shields.io/badge/Support-Crypto-FF1E27?style=for-the-badge" alt="Support Jobee'sLair with crypto"></a>
-  <a href="https://discord.gg/jobees"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord"></a>
+  <a href="https://discord.gg/w5dtAMBVgZ"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Discord"></a>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 > [!IMPORTANT]
 > **Everything official goes out on Discord or X:**
-> [Discord](https://discord.gg/jobees) · [X (@jvk3r_)](https://x.com/jvk3r_)
+> [Discord](https://discord.gg/w5dtAMBVgZ) · [X (@jvk3r_)](https://x.com/jvk3r_)
 
 > [!WARNING]
 > **What you download is on you.** Only download stuff you legally own or have permission to use: your own backups,
@@ -107,7 +107,7 @@ same way.
 > not just the start and end.
 
 Copy buttons and QR codes are on [jobees.org/#support](https://jobees.org/#support). Sent something? Open a
-**Supporter Role (crypto)** ticket on [Discord](https://discord.gg/jobees) with the transaction link and you'll
+**Supporter Role (crypto)** ticket on [Discord](https://discord.gg/w5dtAMBVgZ) with the transaction link and you'll
 get the Supporter role.
 
 ## What you need
@@ -154,7 +154,7 @@ don't use it.
 
 ## Help and bug reports
 
-Ask in **#ps4-help** on [Discord](https://discord.gg/jobees). In the app, **Settings → Jobee'sLair → Report a bug**
+Ask in **#ps4-help** on [Discord](https://discord.gg/w5dtAMBVgZ). In the app, **Settings → Jobee'sLair → Report a bug**
 sends me the app's and the downloader's logs and gives you a code. Put that code in your post.
 
 ## Content Neutrality & DMCA Notice
@@ -168,7 +168,7 @@ Jobee'sLair is a user-driven download tool, not a content service.
 
 **To report an infringing catalog entry,** use GitHub's
 [DMCA process](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy) naming this
-repository, or open a ticket on [Discord](https://discord.gg/jobees). Include the work and its owner, where the
+repository, or open a ticket on [Discord](https://discord.gg/w5dtAMBVgZ). Include the work and its owner, where the
 entry is (its title ID, or the exact address), your contact details, a good-faith statement that the use is not
 authorized, and a statement under penalty of perjury that the notice is accurate and you are the owner or authorized
 to act. A complete notice is reviewed promptly and the entries it identifies are removed in a following release.
