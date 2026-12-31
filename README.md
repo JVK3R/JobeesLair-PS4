@@ -62,8 +62,9 @@ I rebuilt the PS4 app from scratch on **JoUI**, my own engine, made just for the
 - **Files.** Browse the PS4's drive and USB drives. Press X on a package to install it, or on an archive to unpack it.
 - **Downloads to a USB drive** (exFAT) if you pick it in Settings, and it checks your free space before it starts.
 - **Search with its own keyboard,** made for the controller.
-- **9 languages:** English, Español, Français, Deutsch, Italiano, Português (Brasil), Русский, Bahasa Indonesia and
-  العربية. It follows your console's language, or you can pick one in Settings.
+- **17 languages:** English, Español, Français, Deutsch, Italiano, Português (Brasil), Русский, Bahasa Indonesia,
+  العربية, Türkçe, Polski, 日本語, 简体中文, 한국어, Nederlands, Tiếng Việt and ไทย. It follows your console's language, or
+  you can pick one in Settings.
 - **Report a bug** in Settings sends me the app's and the downloader's logs and gives you a code.
 
 <p align="center">
